@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Lance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <h1>Lance Allen S. Macaspac</h1>
+        <p class="tagline">BSIT NW2C</p>
+    </div>
+</header>
+
+<section class="container about">
+    <img src="img/420709044_401980902323927_226947345452731324_n.jpg" alt="Profile Picture">
+    <div>
+        <h2>About Me</h2>
+        <p>
+            I'm a student who loves music, lyric writing and composing. I also like cycling and traveling. My dream is to become successful no matter which path I'll take, whether I'll be a song artist, a good programmer, or be successful in both.
+        </p>
+    </div>
+</section>
+<!-- Toggle Button -->
+<button id="toggle-player">🎵</button>
+
+<section class="music-player hidden" id="music-player">
+    <h2>My Tracks</h2>
+
+    <div class="track-cover-container">
+        <img id="track-cover" src="img/cover-dreamless.jpg" alt="Track Cover">
+    </div>
+
+    <p id="track-name">Dreamless</p>
+
+    <input type="range" id="progress" min="0" max="100" value="0">
+
+    <div class="player-controls">
+        <button id="prev" title="Previous Track">⏮</button>
+        <button id="play" title="Play">▶</button>
+        <button id="pause" title="Pause">⏸</button>
+        <button id="next" title="Next Track">⏭</button>
+    </div>
+
+    <div class="volume-control">
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+    </div>
+
+    <audio id="audio" src="music/Dreamless.mp3"></audio>
+</section>
+
+
+
+
+<section class="container">
+    <h2>Skills</h2>
+    <ul class="skills">
+        <li>Music Production</li>
+        <li>Lyric Writing</li>
+        <li>Singing</li>
+        <li>Videography</li>
+        <li>Editing</li>
+    </ul>
+</section>
+
+<section class="container">
+    <h2>Projects & Experience</h2>
+    <div class="card">
+        <h3>Music Production</h3>
+        <p>Bandlab: <a href="https://www.bandlab.com/track/5a28d819-588c-ef11-8474-6045bd375453?revId=5928d819-588c-ef11-8474-6045bd375453">Twilight</a></p>
+    </div>
+    <div class="card">
+        <h3>Lyric Writing & Singing</h3>
+        <p>Bandlab: <a href="https://www.bandlab.com/track/ccc5c432-01a4-f011-8e64-6045bd354e91?revId=cbc5c432-01a4-f011-8e64-6045bd354e91">:/</a></p>
+        </div>
+    <div class="card">
+        <h3>Videography</h3>
+        <p>Facebook: <a href="https://www.facebook.com/share/v/1GDp85m25A/">Goyo ang Unang Mhiemang Heneral</a></p>
+            </div> 
+    <div class="card">
+        <h3>Editing</h3>
+        <p>Facebook: <a href="https://www.facebook.com/share/p/16neeikNLS/">TRC Senior Ball Teaser</a></p>
+            </div>
+</section>
+
+<section class="container contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:lasmacaspac24@bpsu.edu.ph">lasmacaspac24@bpsu.edu.ph</a></p>
+    <p>Facebook: <a href="https://www.facebook.com/SaltedLettuce/">facebook.com/lance</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Lance Allen S. Macaspac</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
